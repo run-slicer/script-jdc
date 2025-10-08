@@ -1,0 +1,28 @@
+{
+    "name": "script-jdc",
+    "version": "1.0.0",
+    "type": "module",
+    "author": "run-slicer",
+    "license": "GPL-3.0-only",
+    "description": "A slicer script binding for the JD-Core decompiler.",
+    "scripts": {
+        "build": "rollup --config rollup.config.ts --configPlugin @rollup/plugin-typescript",
+        "format": "prettier . --write"
+    },
+    "dependencies": {
+        "@run-slicer/jdc": "^0.1.1",
+        "@run-slicer/script": "^0.12.0",
+        "comlink": "^4.4.2"
+    },
+    "devDependencies": {
+        "@rollup/plugin-node-resolve": "^16.0.2",
+        "@rollup/plugin-replace": "^6.0.2",
+        "@rollup/plugin-typescript": "^12.1.4",
+        "@types/node": "^24.7.0",
+        "prettier": "^3.6.2",
+        "rollup": "^4.52.4",
+        "tslib": "^2.8.1",
+        "typescript": "^5.9.3"
+    },
+    "packageManager": "pnpm@10.18.1+sha512.77a884a165cbba2d8d1c19e3b4880eee6d2fcabd0d879121e282196b80042351d5eb3ca0935fa599da1dc51265cc68816ad2bddd2a2de5ea9fdf92adbec7cd34"
+}
